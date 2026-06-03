@@ -1,0 +1,15 @@
+flask
+flask-cors
+gunicorn
+python-dotenv
+pyodbc
+requests==2.32.5
+urllib3<3
+charset-normalizer<4
+chardet<6
+cryptography
+joblib
+lightgbm
+openpyxl
+pandas
+scikit-learn

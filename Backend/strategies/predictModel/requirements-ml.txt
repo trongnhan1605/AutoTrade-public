@@ -1,0 +1,7 @@
+tensorflow
+scikit-learn
+joblib
+lightgbm
+numpy
+pandas
+openpyxl

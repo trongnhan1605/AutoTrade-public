@@ -1,0 +1,35 @@
+<svg width="720" height="220" viewBox="0 0 720 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Yoliuliu logo</title>
+  <desc id="desc">A compact trading dashboard logo with a geometric Y mark and YOLIULIU wordmark.</desc>
+  <rect width="720" height="220" rx="44" fill="#0B1020"/>
+  <g filter="url(#shadow)">
+    <rect x="54" y="42" width="136" height="136" rx="36" fill="url(#markBg)"/>
+    <path d="M91 82L121.5 114.5M153 82L121.5 114.5M121.5 114.5V143" stroke="#F8FAFC" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M89 142H154" stroke="#9BE15D" stroke-width="10" stroke-linecap="round"/>
+    <path d="M91 156H132" stroke="#38BDF8" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <g>
+    <text x="222" y="111" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="58" font-weight="800" letter-spacing="0">YOLIULIU</text>
+    <text x="225" y="148" fill="#94A3B8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="3">AUTOTRADE LIVE</text>
+  </g>
+  <path d="M600 67C620 67 636 83 636 103C636 123 620 139 600 139C580 139 564 123 564 103C564 83 580 67 600 67Z" stroke="#26324D" stroke-width="10"/>
+  <path d="M600 67C620 67 636 83 636 103" stroke="#9BE15D" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="600" cy="103" r="10" fill="#38BDF8"/>
+  <defs>
+    <linearGradient id="markBg" x1="54" y1="42" x2="190" y2="178" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0066FF"/>
+      <stop offset="0.52" stop-color="#00C2FF"/>
+      <stop offset="1" stop-color="#39FF88"/>
+    </linearGradient>
+    <filter id="shadow" x="34" y="26" width="176" height="176" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="4"/>
+      <feGaussianBlur stdDeviation="10"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.02 0 0 0 0 0.05 0 0 0 0 0.12 0 0 0 0.35 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_1"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_1" result="shape"/>
+    </filter>
+  </defs>
+</svg>
